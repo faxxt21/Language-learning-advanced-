@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LB12</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="game_area">
+        <div class="sidebar">
+          <h3>Рівень складності</h3>
+          <label class="radio">
+            <input type="radio" name="difficulty" value="easy" checked />
+            <span>Початковий</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="difficulty" value="medium" />
+            <span>Середній</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="difficulty" value="hard" />
+            <span>Високий</span>
+          </label>
+        </div>
+        <div class="main_content">
+          <div class="counter">
+            <span id="current_step">1</span> / <span id="total_steps">10</span>
+          </div>
+          <div class="card" id="card">
+            <h2 id="english_word">Loading...</h2>
+            <p class="hint">(Натисніть на картку, щоб перевірити)</p>
+          </div>
+          <div class="input">
+            <input
+              type="text"
+              id="translation"
+              placeholder="Введіть переклад"
+            />
+          </div>
+          <h3 class="stats_title">Статистика</h3>
+          <div class="stats">
+            <div class="stat_item_correct">
+              <span>Вірно</span>
+              <span id="correct_count">0</span>
+            </div>
+            <div class="stat_item_wrong">
+              <span>Невірно</span>
+              <span id="wrong_count">0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="result" class="modal">
+      <div class="modal_content">
+        <h2>Результат</h2>
+        <p>Ваш рівень знань: <span id="level-text" class="level">...</span></p>
+        <p>Правильних відповідей: <span id="modal-score">0</span></p>
+        <button id="restart_button">Спробувати ще раз</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
